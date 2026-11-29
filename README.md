@@ -36,6 +36,7 @@
 | [0189-rotate-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -89,6 +90,7 @@
 | [0050-powx-n](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -112,6 +114,7 @@
 | ------- |
 | [0078-subsets](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0342-power-of-four) |
 ## Backtracking
 |  |
@@ -127,12 +130,14 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 ## Tree
 |  |
 | ------- |
@@ -220,4 +225,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
