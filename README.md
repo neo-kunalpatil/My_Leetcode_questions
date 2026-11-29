@@ -32,6 +32,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0027-remove-element) |
 | [0078-subsets](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0078-subsets) |
+| [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
@@ -124,11 +125,13 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
 ## Sorting
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0016-3sum-closest) |
+| [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
 ## Tree
 |  |
@@ -205,4 +208,16 @@
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1672-richest-customer-wealth) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
