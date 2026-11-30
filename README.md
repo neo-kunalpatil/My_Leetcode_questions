@@ -28,6 +28,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -52,6 +53,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -90,6 +92,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0011-container-with-most-water) |
 | [0649-dota2-senate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0649-dota2-senate) |
 ## Math
 |  |
