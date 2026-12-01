@@ -4,6 +4,7 @@
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0145-binary-tree-postorder-traversal) |
@@ -34,6 +35,7 @@
 | [0018-4sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0088-merge-sorted-array) |
@@ -61,6 +63,7 @@
 | [0018-4sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0027-remove-element) |
+| [0042-trapping-rain-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0125-valid-palindrome) |
@@ -111,6 +114,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0042-trapping-rain-water) |
 | [0509-fibonacci-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -257,4 +261,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0075-sort-colors) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
