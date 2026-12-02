@@ -55,6 +55,7 @@
 | [1732-find-the-highest-altitude](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1929-concatenation-of-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -77,6 +78,7 @@
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1929-concatenation-of-array) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -97,6 +99,7 @@
 | [0257-binary-tree-paths](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0344-reverse-string) |
 | [0649-dota2-senate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0649-dota2-senate) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Greedy
 |  |
 | ------- |
@@ -153,6 +156,7 @@
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Sorting
 |  |
 | ------- |
