@@ -54,6 +54,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1732-find-the-highest-altitude](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1929-concatenation-of-array) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Two Pointers
 |  |
 | ------- |
@@ -111,6 +112,7 @@
 | [0342-power-of-four](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -150,6 +152,7 @@
 | [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Sorting
 |  |
 | ------- |
@@ -245,6 +248,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
+| [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
