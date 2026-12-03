@@ -1,27 +1,28 @@
 import java.util.Arrays;
 class Solution {
     public int majorityElement(int[] nums) {
-        int candidate=0;
-        int count=0;
-        int n =nums.length;
+        int n=nums.length;
 
-for(int i=0;i<n;i++) {
-        if(count ==0) {
-            candidate= nums[i];
+        HashMap<Integer , Integer> map = new HashMap<>();
+        for(int i=0;i<n;i++) {
+            if(map.containsKey(nums[i])) {
+                int val =  map.get(nums[i]);
+
+                map.put(nums[i], val+1);
+            }
+            else {
+                map.put(nums[i],1);
+            }
+
         }
 
-        if(nums[i]==candidate) {
-            count++;
-        }
-        else{
-            count--;
+        for(Integer key: map.keySet()) {
+            if(map.get(key)> n/2) {
+                return key;
+            }
         }
         
-       
-
-
-    }
-    return candidate;
+    return -1;
     }
 }
 
@@ -65,3 +66,32 @@ for(int i=0;i<n;i++) {
 //         }
         
 // return nums[0];
+
+
+
+
+
+
+
+
+//     int candidate=0;
+//         int count=0;
+//         int n =nums.length;
+
+// for(int i=0;i<n;i++) {
+//         if(count ==0) {
+//             candidate= nums[i];
+//         }
+
+//         if(nums[i]==candidate) {
+//             count++;
+//         }
+//         else{
+//             count--;
+//         }
+        
+       
+
+
+//     }
+//     return candidate;
