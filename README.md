@@ -44,6 +44,7 @@
 | [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0283-move-zeroes) |
@@ -85,6 +86,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0219-contains-duplicate-ii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
 ## Heap (Priority Queue)
 |  |
@@ -159,6 +161,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0169-majority-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
