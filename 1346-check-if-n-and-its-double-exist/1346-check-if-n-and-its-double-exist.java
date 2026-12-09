@@ -1,38 +1,37 @@
-
 import java.util.*;
-
 class Solution {
     public boolean checkIfExist(int[] arr) {
+        int n= arr.length;
+        HashSet<Integer> set= new HashSet<>();
 
-        HashSet<Integer> set = new HashSet<>();
-        int zeroCount = 0;
+  int zcount=0;      
+  for(int i=0;i<n;i++) {
+    set.add(arr[i]);
 
-        // Step 1: Store elements
-        for(int i = 0; i < arr.length; i++) {
-            set.add(arr[i]);
+    if(arr[i]==0) {
+    zcount++;
+    }
 
-            if(arr[i] == 0) {
-                zeroCount++;
-            }
-        }
+  }
 
-        // Step 2: Handle zero
-        if(zeroCount >= 2) {
+if(zcount>=2) {
+    return true;
+}
+
+
+  for(int i:set) {
+    if(i!=0) {
+         int ele = 2*i;
+       
+         if(set.contains(ele)) {
             return true;
+         }
+       
+
+
         }
-
-        // Step 3: Check double and half
-        for(int i : arr) {
-
-            if(i != 0 && set.contains(2 * i)) {
-                return true;
-            }
-
-            if(i % 2 == 0 && i != 0 && set.contains(i / 2)) {
-                return true;
-            }
-        }
-
+  }
         return false;
+        
     }
 }
