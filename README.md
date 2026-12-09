@@ -51,6 +51,7 @@
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
+| [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -172,6 +173,7 @@
 | [0242-valid-anagram](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
+| [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
