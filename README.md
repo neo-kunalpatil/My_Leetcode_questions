@@ -60,6 +60,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1732-find-the-highest-altitude](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1929-concatenation-of-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Two Pointers
@@ -172,6 +173,7 @@
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
 ## Sorting
