@@ -18,6 +18,7 @@
 | [0155-min-stack](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0232-implement-queue-using-stacks) |
+| [0303-range-sum-query-immutable](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0303-range-sum-query-immutable) |
 ## Queue
 |  |
 | ------- |
@@ -50,6 +51,7 @@
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
@@ -266,6 +268,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0303-range-sum-query-immutable) |
 | [1480-running-sum-of-1d-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1732-find-the-highest-altitude) |
 ## Matrix
