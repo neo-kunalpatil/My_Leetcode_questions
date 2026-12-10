@@ -4,23 +4,21 @@ class Solution {
         int[] parr = new int[n];
         int[] sarr= new int[n];
         int[] answer=new int[n];
+         parr[0] = 1;
+         sarr[n-1] = 1;
 
-        for(int i=0;i<n;i++) {
-            if(i==0) {
-                parr[i]=1;
-            }
-            else {
+        for(int i=1;i<n;i++) {
+           
+            
             parr[i]= parr[i-1] * nums[i-1];
-            }
+            
         }
 
-        for(int i=n-1;i>=0;i--) {
-            if(i==n-1) {
-                sarr[i]=1;
-            }
-            else {
+        for(int i=n-2;i>=0;i--) {
+            
+           
                 sarr[i] = sarr[i+1]*nums[i+1];
-            }
+            
         }
 
         for(int i=0;i<n;i++) {
