@@ -57,6 +57,7 @@
 | [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
+| [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1109-corporate-flight-bookings](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1109-corporate-flight-bookings) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
@@ -104,6 +105,7 @@
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
+| [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -187,6 +189,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
+| [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -282,6 +285,7 @@
 | [0303-range-sum-query-immutable](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
+| [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1109-corporate-flight-bookings](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1109-corporate-flight-bookings) |
 | [1480-running-sum-of-1d-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1732-find-the-highest-altitude) |
