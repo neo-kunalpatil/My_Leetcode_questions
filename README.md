@@ -62,6 +62,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1109-corporate-flight-bookings](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1109-corporate-flight-bookings) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
+| [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -107,6 +108,7 @@
 | [0219-contains-duplicate-ii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -142,6 +144,7 @@
 | [0342-power-of-four](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0523-continuous-subarray-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Dynamic Programming
@@ -194,6 +197,7 @@
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
+| [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -291,6 +295,7 @@
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
 | [1109-corporate-flight-bookings](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1109-corporate-flight-bookings) |
+| [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1480-running-sum-of-1d-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1991-find-the-middle-index-in-array) |
