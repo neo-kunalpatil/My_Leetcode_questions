@@ -54,6 +54,7 @@
 | [0283-move-zeroes](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
+| [0523-continuous-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
@@ -140,6 +141,7 @@
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0509-fibonacci-number) |
+| [0523-continuous-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0523-continuous-subarray-sum) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Dynamic Programming
@@ -187,6 +189,7 @@
 | [0242-valid-anagram](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
+| [0523-continuous-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
@@ -283,6 +286,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0303-range-sum-query-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
@@ -332,4 +336,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0128-longest-consecutive-sequence) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
