@@ -54,6 +54,7 @@
 | [0283-move-zeroes](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
+| [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
@@ -184,6 +185,7 @@
 | [0242-valid-anagram](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
+| [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -278,6 +280,7 @@
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
 | [1109-corporate-flight-bookings](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1109-corporate-flight-bookings) |
 | [1480-running-sum-of-1d-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1480-running-sum-of-1d-array) |
