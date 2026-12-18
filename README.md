@@ -62,6 +62,7 @@
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1109-corporate-flight-bookings) |
 | [1207-unique-number-of-occurrences](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -114,6 +115,7 @@
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0643-maximum-average-subarray-i) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -304,6 +306,7 @@
 | [0525-contiguous-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1109-corporate-flight-bookings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1480-running-sum-of-1d-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1480-running-sum-of-1d-array) |
@@ -334,6 +337,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
+| [1004-max-consecutive-ones-iii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Quicksort
