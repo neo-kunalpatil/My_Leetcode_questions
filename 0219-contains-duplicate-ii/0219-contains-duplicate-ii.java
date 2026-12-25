@@ -1,22 +1,31 @@
 import java.util.*;
 class Solution {
-    public boolean containsNearbyDuplicate(int[] nums, int k) {
-        HashMap<Integer , Integer> map= new HashMap<>();
-    int n= nums.length;
-        for(int i=0;i<n;i++) {
-            if(map.containsKey(nums[i])) {
-                int diff= Math.abs(i-map.get(nums[i]));
-                if(diff<=k) {
-                    return true;
-                }
-            
-            }
-           
-                map.put(nums[i], i);
-            
+    public boolean containsNearbyDuplicate(int[] arr, int k) {
+        int i=0;
+        int j=0;
+        int n=arr.length;
+        
 
+        HashSet<Integer> set = new HashSet<>();
+       
+
+
+        while(j<n) {
+            if(set.contains(arr[j])) {
+                return true;
+            }
+            else {
+                set.add(arr[j]);
+                
+            }
+
+            if((j-i)>=k) {
+                set.remove(arr[i]);
+                i++;
+            }
+            j++;
         }
-        return false;
+return false;
         
     }
 }
