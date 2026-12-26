@@ -78,6 +78,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1732-find-the-highest-altitude](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1929-concatenation-of-array) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [1991-find-the-middle-index-in-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1991-find-the-middle-index-in-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2270-number-of-ways-to-split-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2270-number-of-ways-to-split-array) |
@@ -124,6 +125,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1652-defuse-the-bomb](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1652-defuse-the-bomb) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Heap (Priority Queue)
 |  |
@@ -236,6 +238,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Tree
 |  |
