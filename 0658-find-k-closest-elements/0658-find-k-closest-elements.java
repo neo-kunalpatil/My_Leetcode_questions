@@ -11,7 +11,7 @@ while(j<n-1) {
     int left = Math.abs(arr[i]-x);
     int right = Math.abs(arr[j+1]-x);
 
-    if(left<=right) {
+    if(left<right || left==right && arr[i]< arr[j+1]) {
         break;
     }
     i++;
