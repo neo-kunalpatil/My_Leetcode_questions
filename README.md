@@ -87,6 +87,7 @@
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3364-minimum-positive-sum-subarray](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/3364-minimum-positive-sum-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,6 +132,7 @@
 | [1652-defuse-the-bomb](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1652-defuse-the-bomb) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3364-minimum-positive-sum-subarray](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/3364-minimum-positive-sum-subarray) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -332,6 +334,7 @@
 | [1991-find-the-middle-index-in-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1991-find-the-middle-index-in-array) |
 | [2270-number-of-ways-to-split-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2270-number-of-ways-to-split-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2389-longest-subsequence-with-limited-sum) |
+| [3364-minimum-positive-sum-subarray](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/3364-minimum-positive-sum-subarray) |
 ## Matrix
 |  |
 | ------- |
