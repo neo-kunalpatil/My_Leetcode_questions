@@ -9,7 +9,9 @@ class Solution {
         Deque<Integer> deq = new ArrayDeque<>();
 
         while(j<n) { 
-
+ if(!deq.isEmpty() && deq.peekFirst()<i) {
+                deq.pollFirst();
+            }
 
              while(!deq.isEmpty() && arr[deq.peekLast()]<=arr[j]) {
                 deq.pollLast();
@@ -17,9 +19,7 @@ class Solution {
 
             deq.offerLast(j);
 
-            if(deq.peekFirst()<i) {
-                deq.pollFirst();
-            }
+           
            
 
             if(j-i+1==k) {
