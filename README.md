@@ -113,6 +113,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1929-concatenation-of-array) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3894-traffic-signal-color](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -150,6 +151,7 @@
 | [0344-reverse-string](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0344-reverse-string) |
 | [0649-dota2-senate](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0649-dota2-senate) |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2744-find-maximum-number-of-string-pairs) |
+| [3894-traffic-signal-color](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -169,6 +171,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [3894-traffic-signal-color](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
