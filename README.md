@@ -379,4 +379,8 @@
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0523-continuous-subarray-sum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
