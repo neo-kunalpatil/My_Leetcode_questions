@@ -60,6 +60,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0658-find-k-closest-elements) |
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
+| [0704-binary-search](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
@@ -359,6 +360,7 @@
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0658-find-k-closest-elements) |
+| [0704-binary-search](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2389-longest-subsequence-with-limited-sum) |
