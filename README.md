@@ -62,6 +62,7 @@
 | [0697-degree-of-an-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0724-find-pivot-index) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0904-fruit-into-baskets](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0977-squares-of-a-sorted-array) |
@@ -361,6 +362,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
 | [0658-find-k-closest-elements](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0704-binary-search) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/2389-longest-subsequence-with-limited-sum) |
@@ -388,4 +390,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0239-sliding-window-maximum) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
