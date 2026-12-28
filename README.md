@@ -166,6 +166,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
@@ -357,6 +358,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0349-intersection-of-two-arrays) |
@@ -394,4 +396,8 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0852-peak-index-in-a-mountain-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
