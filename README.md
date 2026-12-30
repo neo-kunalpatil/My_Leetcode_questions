@@ -37,6 +37,7 @@
 | [0018-4sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0075-sort-colors) |
@@ -358,6 +359,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0268-missing-number) |
