@@ -404,4 +404,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0069-sqrtx) |
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/neo-kunalpatil/My_Leetcode_questions/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
