@@ -21,7 +21,8 @@ class Solution {
 
 while(l<r) {
             int mid= (l+r)/2;
-     if(arr[mid]> arr[mid+1]) {
+
+            if(arr[mid] > arr[mid+1]) {
                 r=mid;
             }
             else  {
